@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en-CA" data-site="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Section 67.7 calculator: Airbnb expenses denied vs a 90-day rental (Canada, 2026)</title>
+<meta name="description" content="If your short-term rental is not licensed where the province or municipality requires it, section 67.7 denies every expense — property tax, interest, utilities and CCA. Enter your numbers and compare the after-tax result with a 90-day-plus long-term tenancy. Free, browser-only.">
+<link rel="canonical" href="https://jwrkh0943-ctrl.github.io/ca-calc/">
+<link rel="alternate" hreflang="en-CA" href="https://jwrkh0943-ctrl.github.io/ca-calc/">
+<link rel="alternate" hreflang="fr-CA" href="https://jwrkh0943-ctrl.github.io/ca-calc/fr.html">
+<link rel="alternate" hreflang="x-default" href="https://jwrkh0943-ctrl.github.io/ca-calc/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-adsense-account" content="ca-pub-2935953160873995">
+<meta name="theme-color" content="#0b4f3a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Maple STR Lab">
+<meta property="og:title" content="Section 67.7 calculator: what an unlicensed Airbnb really costs in tax">
+<meta property="og:description" content="A non-compliant short-term rental loses every deduction, including CCA, for the non-compliant days. See the denied amount, the extra tax, and whether a 90-day tenancy leaves you better off.">
+<meta property="og:url" content="https://jwrkh0943-ctrl.github.io/ca-calc/">
+<meta property="og:locale" content="en_CA">
+<meta property="og:locale:alternate" content="fr_CA">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b4f3a'/%3E%3Ctext x='32' y='44' font-size='25' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3ECA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Section 67.7 short-term rental calculator (Canada, 2026)",
+  "url":"https://jwrkh0943-ctrl.github.io/ca-calc/",
+  "applicationCategory":"FinanceApplication",
+  "operatingSystem":"Any browser",
+  "inLanguage":"en-CA",
+  "isAvailableFree":true,
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"CAD"},
+  "description":"Calculates the non-compliant amount under section 67.7 of the Income Tax Act (A × B ÷ C), the extra tax at 2026 federal and provincial bracket rates, and compares the after-tax result of a short-term rental with a long-term tenancy of 90 or more consecutive days.",
+  "featureList":["Section 67.7 non-compliant amount formula A × B ÷ C","Expense denial pro-rated by non-compliant nights","CCA denial with the undepreciated capital cost preserved","2026 federal and provincial bracket tax for all 13 jurisdictions","Comparison with a 90+ day long-term tenancy","Break-even long-term rent","Registration and licence cost against the tax recovered"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BreadcrumbList",
+  "itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Maple STR Lab","item":"https://jwrkh0943-ctrl.github.io/ca-calc/"},
+    {"@type":"ListItem","position":2,"name":"Section 67.7 calculator","item":"https://jwrkh0943-ctrl.github.io/ca-calc/"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"What is a non-compliant short-term rental under section 67.7?","acceptedAnswer":{"@type":"Answer","text":"A short-term rental is a residential property rented or offered for rent for less than 90 consecutive days. It is non-compliant at any time if the province or municipality does not permit short-term rentals at that location, or if it does not comply with all applicable registration, licensing and permit requirements. The CRA gives a Toronto condo listed without the city's registration number as the classic example."}},
+    {"@type":"Question","name":"How much of the expense is denied?","acceptedAnswer":{"@type":"Answer","text":"The non-compliant amount is A × B ÷ C, where A is the total that would otherwise be deductible for the property's use as a short-term rental, B is the number of days in the year it was non-compliant, and C is the number of days it was a short-term rental. If it was non-compliant all year, every expense is denied."}},
+    {"@type":"Question","name":"Is capital cost allowance denied too?","acceptedAnswer":{"@type":"Answer","text":"Yes. Section 67.7 denies the non-compliant amount of CCA as well, calculated on the same day ratio. The undepreciated capital cost is not lost, so the denied CCA can generally be claimed in a later year when the property is compliant — it is a timing cost rather than a permanent loss."}},
+    {"@type":"Question","name":"Do I still pay tax on the rent?","acceptedAnswer":{"@type":"Answer","text":"Yes. The income is still taxable; what disappears is the deduction. In the worst case you pay tax on gross rent with no offset for mortgage interest, property tax, insurance, utilities, cleaning or platform fees."}},
+    {"@type":"Question","name":"Does a 90-day tenancy avoid section 67.7?","acceptedAnswer":{"@type":"Answer","text":"Yes. The definition covers rentals of less than 90 consecutive days, so a tenancy of 90 consecutive days or more is outside it entirely and the ordinary rental rules apply. Local bylaws may still apply to shorter stays, and some municipalities use a 28- or 30-day definition for licensing."}},
+    {"@type":"Question","name":"Can CRA reassess an earlier year?","acceptedAnswer":{"@type":"Answer","text":"Yes. Section 67.7(4) allows the Minister to make assessments and reassessments beyond the normal reassessment period to give effect to the denial, so a 2024 or 2025 return is still exposed."}},
+    {"@type":"Question","name":"What if the province or city does not require registration?","acceptedAnswer":{"@type":"Answer","text":"Then the registration test does not bite, but the location test still can: if the municipality does not permit short-term rentals at that address — for example because of zoning or a principal-residence rule — the rental is non-compliant regardless of paperwork."}},
+    {"@type":"Question","name":"Is GST/HST part of this calculation?","acceptedAnswer":{"@type":"Answer","text":"No. Short-term accommodation of less than one month at more than $20 a night is a taxable supply. If you are not GST/HST-registered, the platform generally collects and remits the tax on your behalf; a registrant charges it directly. That is separate from the income tax denial on this page."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calc">Skip to the calculator</a>
+
+<header class="site-header">
+  <div class="head-inner">
+    <a class="brand" href="./"><span class="brand-mark">CA</span><span class="full">Maple STR Lab</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#calc" aria-current="page">Calculator</a>
+      <a href="#rule" class="opt">The rule</a>
+      <a href="#provinces" class="opt">Provinces</a>
+      <a href="#faq">FAQ</a>
+      <a href="fr.html" lang="fr-CA">FR</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <section class="hero">
+    <span class="eyebrow"><span class="dot"></span>Income Tax Act s 67.7 · tax years after 2023</span>
+    <h1>One missing licence can wipe out <span class="hl">every deduction</span> on your Airbnb.</h1>
+    <p class="lede">Since 2024, a short-term rental that is not licensed where the province or municipality requires it loses its expenses — mortgage interest, property tax, insurance, utilities, management fees and CCA — for the non-compliant days. This calculator applies the statutory formula and compares the after-tax result with a 90-day-plus tenancy that falls outside the rule entirely.</p>
+    <div class="hero-meta">
+      <span>✅ Rules and 2026 rates checked 4 December 2026</span>
+      <span>🔒 Runs in your browser</span>
+      <span>CAD · all 13 jurisdictions</span>
+    </div>
+  </section>
+
+  <div class="answer" id="answer" aria-live="polite">
+    <div class="big"><small>Expenses denied</small><span id="bigDenied">$0</span></div>
+    <div class="txt" id="bigDeniedSub">Enter your nights and expenses to see the denial and the tax it creates.</div>
+  </div>
+
+  <section class="section" id="calc">
+    <h2>Your rental, side by side with a 90-day tenancy</h2>
+    <p class="sub">Annual figures. The comparison assumes the same property and the same operating costs, rented long-term instead.</p>
+
+    <div class="calc-wrap">
+      <form class="card calc-card" id="caForm" onsubmit="return false">
+        <h2>Your numbers</h2>
+        <p class="calc-sub">Leave a field at 0 if it does not apply.</p>
+
+        <div class="field">
+          <label for="province">Province or territory</label>
+          <div class="input-row"><select id="province">
+            <option value="BC">British Columbia</option>
+            <option value="AB">Alberta</option>
+            <option value="SK">Saskatchewan</option>
+            <option value="MB">Manitoba</option>
+            <option value="ON">Ontario</option>
+            <option value="QC">Quebec</option>
+            <option value="NB">New Brunswick</option>
+            <option value="NS">Nova Scotia</option>
+            <option value="PE">Prince Edward Island</option>
+            <option value="NL">Newfoundland and Labrador</option>
+            <option value="YT">Yukon</option>
+            <option value="NT">Northwest Territories</option>
+            <option value="NU">Nunavut</option>
+          </select></div>
+        </div>
+
+        <div class="field">
+          <label for="taxableIncome">Your other taxable income <span class="hint">fixes the marginal rate</span></label>
+          <div class="input-row"><input id="taxableIncome" type="number" inputmode="numeric" min="0" step="1000" value="120000"><span class="unit">$ / year</span></div>
+        </div>
+
+        <div class="field">
+          <label for="grossRevenue">Short-term rental revenue <span class="hint">before platform fees</span></label>
+          <div class="input-row"><input id="grossRevenue" type="number" inputmode="numeric" min="0" step="500" value="42000"><span class="unit">$ / year</span></div>
+        </div>
+
+        <div class="field">
+          <label for="strNights">Nights rented as a short-term rental <span class="hint">stays under 90 consecutive days</span></label>
+          <div class="input-row"><input id="strNights" type="number" inputmode="numeric" min="0" max="366" step="1" value="120"><span class="unit">nights</span></div>
+        </div>
+
+        <div class="field">
+          <label for="nonCompliantNights">Nights non-compliant <span class="hint">no licence, registration or permit</span></label>
+          <div class="input-row"><input id="nonCompliantNights" type="number" inputmode="numeric" min="0" max="366" step="1" value="120"><span class="unit">nights</span></div>
+          <div class="chips" data-target="nonCompliantNights">
+            <button class="chip" data-v="0" type="button">All compliant</button>
+            <button class="chip" data-v="60" type="button">Half year</button>
+            <button class="chip" data-v="120" type="button">All year</button>
+          </div>
+        </div>
+
+        <details class="adv" open>
+          <summary>Expenses and CCA</summary>
+          <div class="field">
+            <label for="operatingExpenses">Operating expenses <span class="hint">interest, tax, insurance, utilities, cleaning, fees</span></label>
+            <div class="input-row"><input id="operatingExpenses" type="number" inputmode="numeric" min="0" step="500" value="24000"><span class="unit">$ / year</span></div>
+          </div>
+          <div class="field">
+            <label for="ccaClaimed">CCA claimed <span class="hint">capital cost allowance on furniture and the building share</span></label>
+            <div class="input-row"><input id="ccaClaimed" type="number" inputmode="numeric" min="0" step="500" value="6000"><span class="unit">$ / year</span></div>
+          </div>
+          <div class="field">
+            <label for="registrationCost">Registration or licence cost <span class="hint">what compliance would cost you</span></label>
+            <div class="input-row"><input id="registrationCost" type="number" inputmode="numeric" min="0" step="50" value="450"><span class="unit">$ / year</span></div>
+          </div>
+        </details>
+
+        <details class="adv">
+          <summary>Long-term alternative</summary>
+          <div class="field">
+            <label for="ltMonthlyRent">Monthly rent <span class="hint">90+ consecutive days, e.g. a 12-month lease</span></label>
+            <div class="input-row"><input id="ltMonthlyRent" type="number" inputmode="numeric" min="0" step="50" value="2600"><span class="unit">$ / month</span></div>
+          </div>
+          <div class="field">
+            <label for="ltExpenses">Long-term operating expenses</label>
+            <div class="input-row"><input id="ltExpenses" type="number" inputmode="numeric" min="0" step="500" value="9000"><span class="unit">$ / year</span></div>
+          </div>
+          <div class="field">
+            <label for="ltVacancyWeeks">Vacancy</label>
+            <div class="input-row"><input id="ltVacancyWeeks" type="number" inputmode="numeric" min="0" max="52" step="1" value="2"><span class="unit">weeks / year</span></div>
+          </div>
+        </details>
+
+        <div class="actions">
+          <button class="btn btn-primary" id="copyBtn" type="button">Copy my numbers</button>
+        </div>
+        <p class="field-note" style="margin-top:10px">Nothing is uploaded. Results update as you type.</p>
+      </form>
+
+      <div class="card result-card" id="caResult">
+        <div class="result-head">
+          <div class="rh-label">Non-compliant amount under s 67.7</div>
+          <div class="rh-value" id="bigDeniedMirror">$0</div>
+          <div class="rh-sub" id="bigRate">Expenses denied, and the tax that follows</div>
+          <span class="rh-pill" id="pillRate">—</span>
+        </div>
+        <div class="result-body">
+          <ul class="kpis">
+            <li class="kpi"><dt>Extra tax from the denial</dt><dd id="kExtra">—</dd></li>
+            <li class="kpi"><dt>Short-term net after tax</dt><dd id="kStrNet">—</dd></li>
+            <li class="kpi"><dt>Long-term net after tax</dt><dd id="kLtNet">—</dd></li>
+            <li class="kpi"><dt>Short-term advantage</dt><dd id="kDiff">—</dd></li>
+          </ul>
+
+          <table class="result-tbl">
+            <thead><tr><th>Short-term rental</th><th class="r">Amount</th></tr></thead>
+            <tbody>
+              <tr><td>Revenue</td><td class="r" id="rGross">—</td></tr>
+              <tr><td>Operating expenses<small>deductible only for compliant nights</small></td><td class="r" id="rOpex">—</td></tr>
+              <tr><td>CCA claimed</td><td class="r" id="rCca">—</td></tr>
+              <tr><td>Denied amount<small id="rDeniedNote">A × B ÷ C</small></td><td class="r" id="rDenied">—</td></tr>
+              <tr><td>Taxable rental income</td><td class="r" id="rTaxable">—</td></tr>
+              <tr><td>Tax on that income</td><td class="r" id="rTax">—</td></tr>
+              <tr class="total"><td>Net after tax</td><td class="r" id="rNet">—</td></tr>
+            </tbody>
+          </table>
+
+          <table class="result-tbl">
+            <thead><tr><th>Long-term tenancy (90+ days)</th><th class="r">Amount</th></tr></thead>
+            <tbody>
+              <tr><td>Rent received<small id="lRentNote">after vacancy</small></td><td class="r" id="lGross">—</td></tr>
+              <tr><td>Operating expenses<small>fully deductible</small></td><td class="r" id="lOpex">—</td></tr>
+              <tr><td>Taxable rental income</td><td class="r" id="lTaxable">—</td></tr>
+              <tr><td>Tax on that income</td><td class="r" id="lTax">—</td></tr>
+              <tr class="total"><td>Net after tax</td><td class="r" id="lNet">—</td></tr>
+            </tbody>
+          </table>
+
+          <div class="callout" id="beNote"><b>Break-even</b><br><span id="beText">—</span></div>
+          <div class="callout" id="fixNote">—</div>
+          <div class="callout warn" id="ccaWrap"><span class="ci">↺</span><span id="ccaNote">—</span></div>
+          <p class="field-note" id="marginalNote">—</p>
+          <p class="field-note" id="ltNote">—</p>
+        </div>
+        <div class="result-foot"><span>Tax year 2026</span><span>Income Tax Act s 67.7 · CRA T4036 / T776</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="rule">
+    <div class="prose">
+      <h2>What section 67.7 actually says</h2>
+      <p>Introduced by the 2024 budget and in force for tax years after 2023, section 67.7 denies a deduction for the <b>non-compliant amount</b> of expenses related to using a residential property as a short-term rental. Three definitions do all the work:</p>
+      <ul>
+        <li><b>Short-term rental</b> — a residential property rented or offered for rent for a period of <b>less than 90 consecutive days</b>.</li>
+        <li><b>Non-compliant short-term rental</b> — at any time, a short-term rental that is located where the province or municipality does not permit short-term rentals, or that does not comply with all applicable registration, licensing and permit requirements.</li>
+        <li><b>Non-compliant amount</b> — the formula below.</li>
+      </ul>
+      <div class="formula">Non-compliant amount = A × B ÷ C
+
+A = total expenses that would otherwise be deductible for the property's use as a short-term rental
+B = days in the year the property was a non-compliant short-term rental
+C = days in the year the property was a short-term rental</div>
+      <p>The same ratio applies to capital cost allowance: section 67.7 denies the non-compliant part of CCA, and CRA's Form T776 has a separate Chart B for it. The 2024-only transition rule — compliant by 31 December 2024 means compliant for the whole of 2024 — has expired, so from 2025 onward the day count is what matters.</p>
+
+      <h3>Why the 90-day line matters</h3>
+      <p>The federal definition uses <b>90 consecutive days</b>, not 28 or 30. A tenancy of 90 consecutive days or more is not a short-term rental at all, so section 67.7 cannot apply to it and the ordinary rental rules return: expenses deductible, CCA available, and the rental loss rules in section 31 limiting a loss against other income. Municipalities often use a shorter definition for licensing — Toronto and Nova Scotia use 28 days, PEI uses one month — but that changes the licence requirement, not the federal 90-day line.</p>
+
+      <h3>The two traps</h3>
+      <p><b>Trap one: the denial is not the penalty.</b> The income is still taxable. If the whole year is non-compliant you can be taxed on gross rent, with no deduction for the mortgage interest that in 2026 can be most of the cost.</p>
+      <p><b>Trap two: reassessment is open.</b> Section 67.7(4) lets the Minister reassess outside the normal period to apply the denial, so a 2024 or 2025 return can still be adjusted after the fact. Interest runs from the original balance-due day.</p>
+
+      <h3>GST/HST sits on top</h3>
+      <p>Short-term accommodation — less than one month, more than $20 a night — is a taxable supply. If you are not registered for GST/HST, the platform is generally required to collect and remit it on your supplies; if you are registered, you charge it yourself and claim input tax credits. That is a separate regime from the income tax denial here, and it does not change the s 67.7 arithmetic.</p>
+    </div>
+  </section>
+
+  <section class="section" id="provinces">
+    <div class="prose">
+      <h2>Where the licence requirement actually comes from</h2>
+      <p>Section 67.7 does not create a licensing regime. It borrows whatever the province and municipality already require. These are the five regimes most likely to catch a Canadian host, checked on 4 December 2026:</p>
+      <div class="tbl-wrap">
+        <table class="srctbl">
+          <thead><tr><th>Jurisdiction</th><th>What is required</th><th>Cost / detail</th></tr></thead>
+          <tbody>
+            <tr><td><b>British Columbia</b></td><td>Provincial registration for any stay under 90 consecutive days; principal-residence requirement in municipalities of 10,000+ and participating neighbouring communities; local business licence still required where the municipality imposes one.</td><td>Registration $100 a year for a principal residence, $450 for a secondary unit.</td></tr>
+            <tr><td><b>Vancouver</b></td><td>City short-term rental business licence; the unit must be your principal residence; one licence per person; strata or landlord approval.</td><td>Annual licence, valid to 31 December.</td></tr>
+            <tr><td><b>Toronto</b></td><td>City registration number in the format STR-0000-XXXXXX, displayed on every listing; platforms must validate it.</td><td>Annual registration plus the municipal accommodation tax collected by the platform.</td></tr>
+            <tr><td><b>Quebec</b></td><td>CITQ tourist-accommodation registration; the registration number must appear in any advertisement; GST/QST registration above $30,000 of taxable supplies.</td><td>Registration and classification by the Ministère du Tourisme.</td></tr>
+            <tr><td><b>Nova Scotia</b></td><td>Provincial Short-term Rentals Registry for stays of 28 consecutive days or less; registration number needed to advertise.</td><td>$50 primary residence; commercial tier 1 $2,000, tier 2 $500, tier 3 $240; renew by 1 April.</td></tr>
+            <tr><td><b>Prince Edward Island</b></td><td>Tourism Establishment Licence for stays under one month; municipal approval first where the municipality has planning authority.</td><td>$180 application fee, annual inspection, monthly occupancy reporting.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Alberta, Manitoba, Saskatchewan, New Brunswick, Newfoundland and Labrador, Yukon, the Northwest Territories and Nunavut set short-term rental rules mainly at the municipal level — check the city before you list, because a bylaw licence you never obtained is enough to trigger section 67.7 even where the province has no registry. If the municipality does not permit short-term rentals at the address at all, no licence can cure it.</p>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq">
+    <h2>Questions from hosts</h2>
+    <details><summary>My listing was up for six months before the city registration came through. Is the whole year denied?</summary><p>No. The denial is pro-rated by days: A × B ÷ C. If the unit was rented for 120 nights and only the first 60 were unregistered, half of the otherwise-deductible expenses are denied. Keep the registration date — it is the evidence.</p></details>
+    <details><summary>I rent a room in my own home. Does this apply?</summary><p>It can. The definition covers all or any part of a house or apartment, so a room rented for under 90 consecutive days is a short-term rental. Whether a licence is required depends on the municipality; the principal-residence rules in BC and Vancouver are aimed at exactly this case.</p></details>
+    <details><summary>Is the denied CCA gone forever?</summary><p>Generally no. The denial reduces the CCA you may claim for that year, but the undepreciated capital cost stays with the class. When the property is compliant in a later year, the CCA that was denied can be claimed then, subject to the usual rules. Treat it as a deferral, not a write-off.</p></details>
+    <details><summary>Can I claim the expenses against my salary instead?</summary><p>No. Rental losses are subject to the rental-loss rules, and the denial removes the deduction entirely rather than converting it into a loss. That is why the non-compliant case can produce tax on revenue with no offset.</p></details>
+    <details><summary>Does the platform's tax collection fix this?</summary><p>No. GST/HST collection by the platform deals with indirect tax. Section 67.7 is about income tax deductibility, and it turns on your registration or licence, not on whether the platform remitted GST/HST.</p></details>
+    <details><summary>Which number should I use for "other taxable income"?</summary><p>Your taxable income before the rental, from your return. The calculator uses it to pick the federal and provincial brackets the rental income lands in, and applies the same rate to the denied amount.</p></details>
+    <details><summary>Is this tax advice?</summary><p>No. It is a calculator built from the Act, CRA guidance and the 2026 rate tables. Your situation — principal residence, co-ownership, a corporation, a loss year — needs an accountant.</p></details>
+  </section>
+
+  <section class="section" id="sources">
+    <div class="prose">
+      <h2>Sources and check date</h2>
+      <p class="small">Checked <b>4 December 2026</b>. If a later amendment or a court decision changes the rule, the official text controls.</p>
+      <ul class="small">
+        <li><a href="https://laws-lois.justice.gc.ca/eng/acts/i-3.3/section-67.7.html" rel="noopener">Income Tax Act, section 67.7</a> (current to 12 November 2026) — definitions, A × B ÷ C, CCA, reassessment power.</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html" rel="noopener">CRA — Changes to rules for eligible deductions from short-term rental income</a>.</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/rental-income/rental-expenses-you-cannot-deduct.html" rel="noopener">CRA — Rental expenses you cannot deduct</a> (line 9365/9366/9367, Chart A and Chart B).</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html" rel="noopener">CRA — 2026 federal and provincial tax rates and income brackets</a>.</li>
+        <li><a href="https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/income-tax-rates/" rel="noopener">Revenu Québec — 2026 income tax rates</a>.</li>
+        <li><a href="https://www2.gov.bc.ca/gov/content/housing-tenancy/short-term-rentals" rel="noopener">Province of British Columbia — Short-term rentals</a>; <a href="https://vancouver.ca/doing-business/short-term-rentals.aspx" rel="noopener">City of Vancouver</a>; <a href="https://www.toronto.ca/community-people/housing-shelter/rental-housing-rights-information/short-term-rentals/" rel="noopener">City of Toronto</a>; <a href="https://www.novascotia.ca/register-your-short-term-accommodation" rel="noopener">Nova Scotia registry</a>; <a href="https://www.tourismpei.com/industry/your-tourism-business/starting-a-tourism-accommodation" rel="noopener">Tourism PEI</a>.</li>
+        <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/digital-economy-gsthst/charge-collect/platform-based-accommodation.html" rel="noopener">CRA — Platform-based short-term accommodation: GST/HST</a>.</li>
+      </ul>
+      <p class="small">This page is general information, not tax, legal or financial advice.</p>
+    </div>
+  </section>
+
+  <div class="cta-card">
+    <h3>More free calculators from the lab</h3>
+    <p>Browser-only, no sign-up, sources on every page.</p>
+    <div class="cta-actions">
+      <a class="btn btn-ghost" href="https://jwrkh0943-ctrl.github.io/in-calc/">India old vs new tax regime</a>
+      <a class="btn btn-ghost" href="https://jwrkh0943-ctrl.github.io/ie-calc/">Ireland MyFutureFund</a>
+      <a class="btn btn-ghost" href="https://jwrkh0943-ctrl.github.io/b2b-calc/fba-carrier-claim-calculator.html">FBA &amp; carrier claims</a>
+      <a class="btn btn-ghost" href="https://jwrkh0943-ctrl.github.io/b2b-calc/">B2B calculators</a>
+    </div>
+    <p class="disclosure">Some links on this site are affiliate links. They do not change what you pay.</p>
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Maple STR Lab</h4>
+        <p class="foot-note">Free, browser-only calculators for Canadian rental hosts. No accounts, no uploads.</p>
+      </div>
+      <div>
+        <h4>On this page</h4>
+        <ul>
+          <li><a href="#calc">s 67.7 calculator</a></li>
+          <li><a href="#rule">The rule and the formula</a></li>
+          <li><a href="#provinces">Provincial requirements</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More from the lab</h4>
+        <ul>
+          <li><a href="https://jwrkh0943-ctrl.github.io/">All tools</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/b2b-calc/">B2B Calc Lab</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/in-calc/">TaxYear Lab IN</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/ie-calc/">FutureFund Lab IE</a></li>
+          <li><a href="fr.html" lang="fr-CA">Version française</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">© 2026 Maple STR Lab. General information only — not tax advice. Rules checked 4 December 2026 against the Income Tax Act, CRA guidance and provincial requirements. <a href="https://jwrkh0943-ctrl.github.io/privacy.html">Privacy</a> · <a href="privacy.html">Site privacy</a></p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script async src="https://jwrkh0943-ctrl.github.io/ga4.js"></script>
+<script src="https://jwrkh0943-ctrl.github.io/report-share.js"
+  data-lang="en"
+  data-report-target="#caResult"
+  data-cta-href="https://jwrkh0943-ctrl.github.io/b2b-calc/"
+  data-cta-label="More free calculators"
+  data-cta-note="No sign-up, browser-only"></script>
+</body>
+</html>
