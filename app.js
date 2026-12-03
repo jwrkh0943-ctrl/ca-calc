@@ -129,6 +129,7 @@
   function money(n) {
     var v = Math.round(n);
     var s = Math.abs(v).toLocaleString(LANG === 'fr' ? 'fr-CA' : 'en-CA');
+    if (LANG === 'fr') return (v < 0 ? '−' : '') + s + ' $';
     return (v < 0 ? '−' : '') + '$' + s;
   }
   function pct(x) { return (x * 100).toFixed(2) + ' %'; }
