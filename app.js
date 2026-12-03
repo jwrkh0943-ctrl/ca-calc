@@ -37,6 +37,7 @@
       nocca: 'CCA is denied for those nights but the undepreciated capital cost is not lost — the denied CCA can be claimed in a later year when the property is compliant, so treat that part as a timing cost, not a permanent one.',
       highB: 'The non-compliant nights exceed the nights rented, so the whole short-term rental portion is denied.',
       zeroC: 'Enter the nights the property was rented as a short-term rental (fewer than 90 consecutive days) to calculate the denial.',
+      allGood: 'Fully compliant for every short-term night: no amount is denied, and the whole ${A} of expenses and CCA stays deductible. Keep the registration or licence number on the listing and the renewal date in the calendar.',
       marginal: 'Marginal combined rate used: {m}% ({p}). Bracket rates only — Ontario surtax and basic-personal-amount clawbacks can add a point or two.',
       ltnote: 'The long-term comparison assumes a 90+ consecutive-day tenancy, which is outside the s 67.7 definition entirely.',
       breakEven: 'A long-term rent of {r} a month (after {v} weeks vacancy) matches the after-tax result of the short-term rental.',
@@ -49,6 +50,7 @@
       nocca: 'L’ACC est refusée pour ces nuits, mais la fraction non amortie du coût en capital n’est pas perdue : elle pourra être demandée une année ultérieure conforme. Il s’agit d’un coût de report, non d’une perte définitive.',
       highB: 'Les nuits non conformes dépassent les nuits louées : toute la portion location à court terme est refusée.',
       zeroC: 'Indiquez le nombre de nuits louées à court terme (moins de 90 jours consécutifs) pour calculer le refus.',
+      allGood: 'Entièrement conforme pour toutes les nuits à court terme : aucun montant n’est refusé et la totalité des {A} $ de dépenses et d’ACC reste déductible. Conservez le numéro d’enregistrement ou de permis sur l’annonce et la date de renouvellement.',
       marginal: 'Taux marginal combiné retenu : {m} % ({p}). Taux par tranche seulement — la surtaxe de l’Ontario et la réduction du montant personnel de base peuvent ajouter un ou deux points.',
       ltnote: 'La comparaison à long terme suppose un bail de 90 jours consécutifs ou plus, hors du champ de l’art. 67.7.',
       breakEven: 'Un loyer à long terme de {r} $ par mois (après {v} semaines d’inoccupation) égale le résultat après impôt de la location à court terme.',
@@ -185,8 +187,9 @@
     var msg;
     if (c.C === 0) msg = T.zeroC;
     else if (inp.nonCompliantNights > c.C) msg = T.highB;
+    else if (c.denied < 0.005) msg = fill(T.allGood, {A: money(c.A)});
     else {
-      msg = fill(T.compliantHint, {C: c.C, A: money(c.A), tax: money(c.recovery), fee: money(c.registrationCost)});
+      msg = fill(T.compliantHint, {C: c.C, A: money(c.A), tax: money(c.extraTax), fee: money(c.registrationCost)});
     }
     $('fixNote').textContent = msg;
     $('fixNote').className = 'callout ' + (c.denied > 0 ? '' : 'good');
