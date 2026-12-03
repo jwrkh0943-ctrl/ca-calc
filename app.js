@@ -178,7 +178,7 @@
     $('lTaxable').textContent = money(c.lt.taxable);
     $('lTax').textContent = money(c.lt.tax);
     $('lNet').textContent = money(c.lt.net);
-    $('lRent').textContent = money(inp.ltMonthlyRent);
+    if ($('lRentNote')) $('lRentNote').textContent = money(inp.ltMonthlyRent) + (LANG === 'fr' ? ' par mois, après inoccupation' : ' a month, after vacancy');
 
     $('marginalNote').textContent = fill(T.marginal, {m: (c.marginal * 100).toFixed(2), p: PROV_NAME[c.province]});
 
