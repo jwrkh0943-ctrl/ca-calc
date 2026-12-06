@@ -223,11 +223,11 @@
       ? ['Art. 67.7 — location à court terme', 'Nuits : ' + c.B + ' non conformes sur ' + c.C,
          'Dépenses refusées : ' + money(c.denied), 'Impôt supplémentaire : ' + money(c.extraTax),
          'Résultat court terme après impôt : ' + money(c.str.net), 'Résultat long terme après impôt : ' + money(c.lt.net),
-         'Écart : ' + money(c.diff), 'Vérifié le 4 décembre 2026 · jwrkh0943-ctrl.github.io/ca-calc/']
+         'Écart : ' + money(c.diff), 'Vérifié le 4 décembre 2026 · rulecalc.io/ca-calc/']
       : ['Section 67.7 — short-term rental', 'Nights: ' + c.B + ' non-compliant of ' + c.C,
          'Expenses denied: ' + money(c.denied), 'Extra tax: ' + money(c.extraTax),
          'STR after-tax result: ' + money(c.str.net), 'Long-term after-tax result: ' + money(c.lt.net),
-         'Difference: ' + money(c.diff), 'Checked 4 December 2026 · jwrkh0943-ctrl.github.io/ca-calc/'];
+         'Difference: ' + money(c.diff), 'Checked 4 December 2026 · rulecalc.io/ca-calc/'];
     var text = lines.join('\n');
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(function () {
