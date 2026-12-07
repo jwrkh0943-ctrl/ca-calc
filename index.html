@@ -206,6 +206,7 @@
             <li class="kpi"><dt>Long-term net after tax</dt><dd id="kLtNet">—</dd></li>
             <li class="kpi"><dt>Short-term advantage</dt><dd id="kDiff">—</dd></li>
           </ul>
+          <p class="field-note" id="strDef">Short-term net after tax = revenue − operating expenses − CCA − income tax. The denied amount is already inside those expenses; it only loses its tax shield, so it is not added to income again.</p>
 
           <table class="result-tbl">
             <thead><tr><th>Short-term rental</th><th class="r">Amount</th></tr></thead>
@@ -213,10 +214,11 @@
               <tr><td>Revenue</td><td class="r" id="rGross">—</td></tr>
               <tr><td>Operating expenses<small>deductible only for compliant nights</small></td><td class="r" id="rOpex">—</td></tr>
               <tr><td>CCA claimed</td><td class="r" id="rCca">—</td></tr>
-              <tr><td>Denied amount<small id="rDeniedNote">A × B ÷ C</small></td><td class="r" id="rDenied">—</td></tr>
+              <tr><td>Denied amount<small id="rDeniedNote">A × B ÷ C · added back to income, not deductible</small></td><td class="r" id="rDenied">—</td></tr>
+              <tr><td>Profit before tax<small>revenue − expenses − CCA</small></td><td class="r" id="rProfit">—</td></tr>
               <tr><td>Taxable rental income</td><td class="r" id="rTaxable">—</td></tr>
               <tr><td>Tax on that income</td><td class="r" id="rTax">—</td></tr>
-              <tr class="total"><td>Net after tax</td><td class="r" id="rNet">—</td></tr>
+              <tr class="total"><td>Net after tax<small>profit before tax − tax</small></td><td class="r" id="rNet">—</td></tr>
             </tbody>
           </table>
 

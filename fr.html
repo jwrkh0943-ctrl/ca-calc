@@ -205,6 +205,7 @@
             <li class="kpi"><dt>Long terme, après impôt</dt><dd id="kLtNet">—</dd></li>
             <li class="kpi"><dt>Avantage du court terme</dt><dd id="kDiff">—</dd></li>
           </ul>
+          <p class="field-note" id="strDef">Court terme après impôt = revenus − dépenses d’exploitation − ACC − impôt. Le montant refusé est déjà compris dans ces dépenses : il perd seulement son effet fiscal et n’est pas ajouté de nouveau au revenu.</p>
 
           <table class="result-tbl">
             <thead><tr><th>Location à court terme</th><th class="r">Montant</th></tr></thead>
@@ -212,10 +213,11 @@
               <tr><td>Revenus</td><td class="r" id="rGross">—</td></tr>
               <tr><td>Dépenses d’exploitation<small>déductibles seulement pour les nuits conformes</small></td><td class="r" id="rOpex">—</td></tr>
               <tr><td>ACC demandée</td><td class="r" id="rCca">—</td></tr>
-              <tr><td>Montant refusé<small>A × B ÷ C</small></td><td class="r" id="rDenied">—</td></tr>
+              <tr><td>Montant refusé<small id="rDeniedNote">A × B ÷ C · ajouté au revenu, non déductible</small></td><td class="r" id="rDenied">—</td></tr>
+              <tr><td>Résultat avant impôt<small>revenus − dépenses − ACC</small></td><td class="r" id="rProfit">—</td></tr>
               <tr><td>Revenu de location imposable</td><td class="r" id="rTaxable">—</td></tr>
               <tr><td>Impôt sur ce revenu</td><td class="r" id="rTax">—</td></tr>
-              <tr class="total"><td>Net après impôt</td><td class="r" id="rNet">—</td></tr>
+              <tr class="total"><td>Net après impôt<small>résultat avant impôt − impôt</small></td><td class="r" id="rNet">—</td></tr>
             </tbody>
           </table>
 

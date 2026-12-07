@@ -94,8 +94,12 @@
 
     var gross = Math.max(0, inp.grossRevenue || 0);
     var strTaxable = gross - opex - cca + denied;
+    /* Net after tax is profit after tax, not taxable income after tax.
+       The denied amount sits inside opex and cca: it is money actually spent but not deductible,
+       so it reduces the result once (through the expense) and must not be added back as income. */
+    var strProfit = gross - opex - cca;
     var strTax = taxAt(ti + strTaxable, province) - taxBase;
-    var strNet = strTaxable - strTax;
+    var strNet = strProfit - strTax;
 
     var months = 12;
     var vacancy = Math.min(52, Math.max(0, inp.ltVacancyWeeks || 0)) / 52;
@@ -115,7 +119,7 @@
     return {
       A: A, B: B, C: C, denied: denied, deniedOpex: deniedOpex, deniedCca: deniedCca,
       marginal: marginal, extraTax: extraTax, province: province,
-      str: { gross: gross, opex: opex, cca: cca, taxable: strTaxable, tax: strTax, net: strNet },
+      str: { gross: gross, opex: opex, cca: cca, profit: strProfit, taxable: strTaxable, tax: strTax, net: strNet },
       lt: { gross: ltGross, opex: ltOpex, taxable: ltTaxable, tax: ltTax, net: ltNet },
       diff: diff, breakEvenMonthly: beMonthly, registrationCost: fee, recovery: recovery,
       feeRatio: recovery > 0 ? fee / recovery : Infinity
@@ -171,6 +175,7 @@
     $('rGross').textContent = money(c.str.gross);
     $('rOpex').textContent = money(c.str.opex);
     $('rCca').textContent = money(c.str.cca);
+    $('rProfit').textContent = money(c.str.profit);
     $('rDenied').textContent = money(c.denied);
     $('rTaxable').textContent = money(c.str.taxable);
     $('rTax').textContent = money(c.str.tax);
