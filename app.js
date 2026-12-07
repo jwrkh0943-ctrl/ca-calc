@@ -53,7 +53,7 @@
       allGood: 'Entièrement conforme pour toutes les nuits à court terme : aucun montant n’est refusé et la totalité des {A} de dépenses et d’ACC reste déductible. Conservez le numéro d’enregistrement ou de permis sur l’annonce et la date de renouvellement.',
       marginal: 'Taux marginal combiné retenu : {m} % ({p}). Taux par tranche seulement — la surtaxe de l’Ontario et la réduction du montant personnel de base peuvent ajouter un ou deux points.',
       ltnote: 'La comparaison à long terme suppose un bail de 90 jours consécutifs ou plus, hors du champ de l’art. 67.7.',
-      breakEven: 'Un loyer à long terme de {r} $ par mois (après {v} semaines d’inoccupation) égale le résultat après impôt de la location à court terme.',
+      breakEven: 'Un loyer à long terme de {r} par mois (après {v} semaines d’inoccupation) égale le résultat après impôt de la location à court terme.',
       impossible: 'À ces chiffres, aucun loyer à long terme ne peut égaler le résultat à court terme — la location à court terme perd de l’argent avant impôt.'
     }
   }[LANG === 'fr' ? 'fr' : 'en'];
