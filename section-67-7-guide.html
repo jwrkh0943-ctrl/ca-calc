@@ -54,6 +54,22 @@
 .g-calc{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(128,128,128,.4);border-radius:10px;padding:9px 14px;text-decoration:none;color:inherit;font-weight:700;font-size:15px;margin:14px 0}
 </style>
 <script async src="https://rulecalc.io/ga4.js"></script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"My municipality does not require a short-term rental licence. Does section 67.7 apply to me?","acceptedAnswer":{"@type":"Answer","text":"Only if the province does. The definition covers a rental located in a province or municipality that does not permit short-term rentals at that location, or that requires registration, a licence or a permit and the rental does not comply with all applicable requirements. If neither layer requires anything and the use is permitted, there is nothing to be non-compliant with. If the province runs a registry — British Columbia does, since 1 May 2025 — the provincial requirement applies even where the municipality asks for nothing."}},
+    {"@type":"Question","name":"I obtained the licence in September. Is the whole year denied?","acceptedAnswer":{"@type":"Answer","text":"No — the denial is prorated by days. B is the number of days the property was a non-compliant short-term rental, so January to August is denied and September to December is not. What the September licence does not do is reach back to January: the 2024 deemed-compliance rule was a one-year exception, and it does not apply to 2025 or later."}},
+    {"@type":"Question","name":"Is capital cost allowance really denied, and is it lost forever?","acceptedAnswer":{"@type":"Answer","text":"It is denied for the non-compliant nights, and it is not lost. The undepreciated capital cost stays in the pool, so the denied CCA can be claimed in a later year when the property is compliant. Treat it as a deferral. The operating expenses in the same formula are a permanent loss for those nights, because they were paid and will never be deductible."}},
+    {"@type":"Question","name":"How would the CRA find out?","acceptedAnswer":{"@type":"Answer","text":"Two ways that do not require an audit of your books. Platforms are required to validate provincial registration numbers against registry data in British Columbia, and listings without a valid number are taken down. Separately, municipalities now have federal funding for enforcement through the Short-Term Rental Enforcement Fund announced in December 2024, which means local bylaw data exists in a form the CRA can request. And subsection 67.7(4) lets the Minister reassess outside the normal period, so a file opened years later still reaches the earlier years."}},
+    {"@type":"Question","name":"What exactly makes a rental short-term for this rule?","acceptedAnswer":{"@type":"Answer","text":"A residential property rented or offered for rent for a period of less than 90 consecutive days. The test is the length of the rental period, not the total days in the year: 200 nights of three-day bookings is a short-term rental, while one 90-day tenancy is not, even if the rest of the year is empty. A property with mixed use needs the two streams separated, because only the short-term stream enters the A × B ÷ C formula."}},
+    {"@type":"Question","name":"Does it matter whether the property is my principal residence?","acceptedAnswer":{"@type":"Answer","text":"Not for section 67.7 itself — the rule is about licensing, not about where you live. It matters indirectly, because several provincial and municipal regimes allow short-term rentals only in a principal residence plus, in B.C., one secondary suite or accessory dwelling unit. In those places, renting a property that is not your principal residence is not permitted at all, which puts it in the first branch of the definition and denies every expense for the whole year."}},
+    {"@type":"Question","name":"Does the rule apply to a corporation or a partnership that owns the property?","acceptedAnswer":{"@type":"Answer","text":"Yes. The definition of non-compliant amount refers to the property's use, and the deemed-compliance rule in subsection 67.7(3) expressly mentions persons (including corporations) and partnerships. A corporation holding a rental property is denied the same fraction of its expenses, and the reassessment rule applies to it the same way."}},
+    {"@type":"Question","name":"How does the calculator get the marginal rate?","acceptedAnswer":{"@type":"Answer","text":"It applies the 2026 federal brackets and the provincial or territorial bracket table for the province you choose, adds the two, and uses the rate at your income plus $1,000. In Quebec it first reduces federal tax by the 16.5% abatement. It does not model the basic personal amount, the Ontario surtax, provincial low-income reductions or credit phase-outs, so the rate can be a point or two off in either direction. That is precise enough to size a decision and not precise enough to file with."}}
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -67,7 +83,7 @@
       <a href="./#rule" class="opt">The rule</a>
       <a href="./#provinces" class="opt">Provinces</a>
       <a href="./#faq">FAQ</a>
-      <a href="fr.html" lang="fr-CA">FR</a>
+      <a href="." lang="fr-CA">FR</a>
     </nav>
   </div>
 </header>
@@ -82,8 +98,6 @@
   <nav class="g-nav" aria-label="Guide pages">
     <a href="./">Calculator</a>
     <a href="./section-67-7-guide.html" aria-current="page">Guide</a>
-    <a href="./section-67-7-examples.html">Worked examples</a>
-    <a href="./section-67-7-faq.html">FAQ</a>
   </nav>
 </section>
 
@@ -139,7 +153,121 @@
     <li><b>The listing itself.</b> The registration number displayed on the listing is a compliance requirement in B.C. and evidence everywhere else.</li>
     <li><b>A day count.</b> Nights rented short-term, nights non-compliant, and the source. The CRA formula runs on days, so a calendar with bookings is the primary document.</li>
   </ul>
-  <p>For the numbers, the <a href="./">calculator</a> takes your nights, expenses, CCA and income and returns the denied amount, the extra tax and the long-term rent that would match the short-term result. The <a href="./section-67-7-examples.html">worked examples</a> show three night counts on the same property, and the <a href="./section-67-7-faq.html">FAQ</a> answers the questions that come up next.</p>
+  <p>For the numbers, the <a href="./">calculator</a> takes your nights, expenses, CCA and income and returns the denied amount, the extra tax and the long-term rent that would match the short-term result. Theshow three night counts on the same property, and theanswers the questions that come up next.</p>
+</section>
+
+
+<!-- Stage2 merge: ca-calc/section-67-7-examples.html -->
+<div id="examples">
+<section class="g-sec g-prose">
+  <h2>The property used in all three cases</h2>
+  <div class="g-tbl-wrap"><table class="g-tbl">
+    <thead><tr><th>Input</th><th class="r">Value</th></tr></thead>
+    <tbody>
+      <tr><td>Province</td><td class="r">British Columbia</td></tr>
+      <tr><td>Other taxable income</td><td class="r">$120,000</td></tr>
+      <tr><td>Short-term rental revenue</td><td class="r">$45,000</td></tr>
+      <tr><td>Operating expenses (property tax, interest, insurance, utilities, platform fees, cleaning)</td><td class="r">$28,000</td></tr>
+      <tr><td>Capital cost allowance claimed</td><td class="r">$6,000</td></tr>
+      <tr><td>Nights rented short-term</td><td class="r">180</td></tr>
+      <tr><td>Registration or licence cost</td><td class="r">$180</td></tr>
+    </tbody>
+  </table></div>
+  <p>At $120,000 of other income in B.C. the combined marginal rate is <b>38.29%</b> — 26% federal (the bracket from $117,045) plus 12.29% provincial (the bracket from $115,648). Every dollar of denied expense is therefore taxed at that rate.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Case 1 — 40 non-compliant nights out of 180</h2>
+  <p>The classic renewal gap: the registration lapsed and was restored six weeks later, or the property was listed before the licence came through.</p>
+  <ol class="g-step">
+    <li><b>A, the deductible base.</b> $28,000 of operating expenses + $6,000 of CCA = <b>$34,000</b>.</li>
+    <li><b>The fraction.</b> B ÷ C = 40 ÷ 180 = 0.2222. The denial is 22.22% of the whole year's deductions, not of 365 days.</li>
+    <li><b>The denied amount.</b> $34,000 × 40 ÷ 180 = <b>$7,556</b> — $6,222 of operating expenses and $1,333 of CCA.</li>
+    <li><b>The extra tax.</b> $7,556 × 38.29% = <b>$2,893</b> (the engine computes it bracket by bracket, which gives the same figure here).</li>
+    <li><b>The licence.</b> $180. Non-compliance costs <b>16 times</b> the registration fee, and the $1,333 of CCA comes back in a later compliant year while the $6,222 does not.</li>
+  </ol>
+  <p>For comparison, the tax attributable to the rental income in the compliant version of this property is $4,212 on $11,000 of net rental income. With 40 non-compliant nights it becomes $7,105 — the rental still works, it just works less.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Case 2 — 90 non-compliant nights</h2>
+  <p>Half the season unlicensed, usually because the operator took the unit off the market rules for a summer sublet and did not check whether the licence follows the unit.</p>
+  <ol class="g-step">
+    <li><b>Denied amount.</b> $34,000 × 90 ÷ 180 = <b>$17,000</b> — $14,000 of expenses and $3,000 of CCA.</li>
+    <li><b>Extra tax.</b> $17,000 at a 38.29% bracket rate = <b>$6,509</b>.</li>
+    <li><b>Rental tax in total.</b> $10,904 instead of $4,212. More than half the tax on this rental is now caused by the gap, not by the profit.</li>
+  </ol>
+  <p>The uncomfortable arithmetic is that the denied $14,000 of operating expenses was still paid. The tax bill rises <i>and</i> the cash went out; nothing about the denial gives the expenses back.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Case 3 — 180 non-compliant nights</h2>
+  <p>The unit was rented short-term all year with no registration at all, in a province that requires one.</p>
+  <ol class="g-step">
+    <li><b>Denied amount.</b> $34,000 × 180 ÷ 180 = <b>$34,000</b>. Every expense is denied, including the entire CCA claim.</li>
+    <li><b>Taxable rental income.</b> $45,000 − $34,000 + $34,000 = <b>$45,000</b> — the gross revenue, taxed as income.</li>
+    <li><b>Extra tax.</b> $34,000 × 38.29% = <b>$13,346</b>, and the tax on the rental is $17,823 against $4,212 in the compliant year.</li>
+    <li><b>What comes back.</b> The $6,000 of CCA is deferred, not lost: the UCC stays in the pool. The $28,000 of operating expenses is gone.</li>
+  </ol>
+  <div class="g-note"><b>Why this case is the one the CRA wins on appeal.</b> Subsection 67.7(4) removes the usual reassessment window for this adjustment. A host who was unlicensed in 2025 can be reassessed in 2032 for 2025, with interest, and the same for every year in between. The exposure compounds by year, which is why the decision is not "can I get away with it this summer".</div>
+</section>
+<section class="g-sec g-prose">
+  <h2>All three cases side by side</h2>
+  <div class="g-tbl-wrap"><table class="g-tbl">
+    <thead><tr><th>Non-compliant nights</th><th class="r">Denied</th><th class="r">of which opex</th><th class="r">of which CCA</th><th class="r">Extra tax</th><th class="r">Rental tax total</th></tr></thead>
+    <tbody>
+      <tr><td>0 (compliant all year)</td><td class="r">$0</td><td class="r">$0</td><td class="r">$0</td><td class="r">$0</td><td class="r">$4,212</td></tr>
+      <tr><td>40 of 180</td><td class="r">$7,556</td><td class="r">$6,222</td><td class="r">$1,333</td><td class="r">$2,893</td><td class="r">$7,105</td></tr>
+      <tr><td>90 of 180</td><td class="r">$17,000</td><td class="r">$14,000</td><td class="r">$3,000</td><td class="r">$6,509</td><td class="r">$10,904</td></tr>
+      <tr><td>180 of 180</td><td class="r">$34,000</td><td class="r">$28,000</td><td class="r">$6,000</td><td class="r">$13,346</td><td class="r">$17,823</td></tr>
+    </tbody>
+  </table></div>
+  <p class="g-small">All values in Canadian dollars. Marginal rate 38.29% (26% federal + 12.29% B.C.), bracket rates only. "Rental tax total" is the tax on the rental income itself, with other income held at $120,000.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>The comparison the Act invites: 90 consecutive days</h2>
+  <p>Section 67.7 only applies to a property rented for less than 90 consecutive days. A 12-month lease at $2,900 a month with two weeks of vacancy produces $33,462 of gross rent and, after $14,000 of expenses, $19,462 of net rental income — a tax cost of about $7,452 at this marginal rate. That is the benchmark the short-term operation has to beat, and the calculator returns the monthly long-term rent that would match it.</p>
+  <p>The comparison is not a recommendation. A long-term tenancy brings residential tenancy law, a tenant who may stay, and a cap on rent increases; a short-term rental brings nightly pricing and the licence. What the number does is stop the argument that "the Airbnb is barely worth it" from being settled by feeling.</p>
+  <p>Run your own nights in the <a href="./">calculator</a>, and read the <a href="#faq">FAQ</a> for the renewal-date and records questions that decide the B figure.</p>
+</section>
+</div>
+
+<!-- Stage2 merge: ca-calc/section-67-7-faq.html -->
+<section class="g-sec g-prose g-faq" id="faq">
+  <h2>Frequently asked questions</h2>
+
+  <details open><summary>My municipality does not require a short-term rental licence. Does section 67.7 apply to me?</summary>
+    <p>Only if the province does. The definition covers a rental located in a province or municipality that does not permit short-term rentals at that location, or that requires registration, a licence or a permit and the rental does not comply with all applicable requirements. If neither layer requires anything and the use is permitted, there is nothing to be non-compliant with. If the province runs a registry — British Columbia does, since 1 May 2025 — the provincial requirement applies even where the municipality asks for nothing.</p>
+  </details>
+
+  <details><summary>I obtained the licence in September. Is the whole year denied?</summary>
+    <p>No — the denial is prorated by days. B is the number of days the property was a non-compliant short-term rental, so January to August is denied and September to December is not. What the September licence does not do is reach back to January: the 2024 deemed-compliance rule was a one-year exception, and it does not apply to 2025 or later.</p>
+  </details>
+
+  <details><summary>Is capital cost allowance really denied, and is it lost forever?</summary>
+    <p>It is denied for the non-compliant nights, and it is not lost. The undepreciated capital cost stays in the pool, so the denied CCA can be claimed in a later year when the property is compliant. Treat it as a deferral. The operating expenses in the same formula are a permanent loss for those nights, because they were paid and will never be deductible.</p>
+  </details>
+
+  <details><summary>How would the CRA find out?</summary>
+    <p>Two ways that do not require an audit of your books. Platforms are required to validate provincial registration numbers against registry data in British Columbia, and listings without a valid number are taken down. Separately, municipalities now have federal funding for enforcement through the Short-Term Rental Enforcement Fund announced in December 2024, which means local bylaw data exists in a form the CRA can request. And subsection 67.7(4) lets the Minister reassess outside the normal period, so a file opened years later still reaches the earlier years.</p>
+  </details>
+
+  <details><summary>What exactly makes a rental "short-term" for this rule?</summary>
+    <p>A residential property rented or offered for rent for a period of less than 90 consecutive days. The test is the length of the rental period, not the total days in the year: 200 nights of three-day bookings is a short-term rental, while one 90-day tenancy is not, even if the rest of the year is empty. A property with mixed use needs the two streams separated, because only the short-term stream enters the A × B ÷ C formula.</p>
+  </details>
+
+  <details><summary>Does it matter whether the property is my principal residence?</summary>
+    <p>Not for section 67.7 itself — the rule is about licensing, not about where you live. It matters indirectly, because several provincial and municipal regimes allow short-term rentals only in a principal residence plus, in B.C., one secondary suite or accessory dwelling unit. In those places, renting a property that is not your principal residence is not permitted at all, which puts it in the first branch of the definition and denies every expense for the whole year.</p>
+  </details>
+
+  <details><summary>Does the rule apply to a corporation or a partnership that owns the property?</summary>
+    <p>Yes. The definition of non-compliant amount refers to the property's use, and the deemed-compliance rule in subsection 67.7(3) expressly mentions persons (including corporations) and partnerships. A corporation holding a rental property is denied the same fraction of its expenses, and the reassessment rule applies to it the same way.</p>
+  </details>
+
+  <details><summary>How does the calculator get the marginal rate?</summary>
+    <p>It applies the 2026 federal brackets and the provincial or territorial bracket table for the province you choose, adds the two, and uses the rate at your income plus $1,000. In Quebec it first reduces federal tax by the 16.5% abatement. It does not model the basic personal amount, the Ontario surtax, provincial low-income reductions or credit phase-outs, so the rate can be a point or two off in either direction. That is precise enough to size a decision and not precise enough to file with.</p>
+  </details>
+</section>
+<section class="g-sec g-prose">
+  <h2>Where to go next</h2>
+  <p>The <a href="./">calculator</a> handles the arithmetic for your own nights and expenses. The <a href="./section-67-7-guide.html">guide</a> covers the statutory wording, the provincial and municipal layers and the records that decide B. The <a href="#examples">worked examples</a> show what 40, 90 and 180 non-compliant nights cost on the same condo.</p>
 </section>
 
 <section class="g-sec g-prose" id="sources">
@@ -181,7 +309,7 @@
           <li><a href="https://rulecalc.io/b2b-calc/">B2B Calc Lab</a></li>
           <li><a href="https://rulecalc.io/in-calc/">TaxYear Lab IN</a></li>
           <li><a href="https://rulecalc.io/ie-calc/">FutureFund Lab IE</a></li>
-          <li><a href="fr.html" lang="fr-CA">Version française</a></li>
+          <li><a href="." lang="fr-CA">Version française</a></li>
         </ul>
       </div>
     </div>
